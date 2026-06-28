@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    background: #ffb300;
+    color: black;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.pedido {
+    background: #1c1c1c;
+    border-left: 5px solid #ffb300;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.pedido:hover {
+    transform: scale(1.01);
+}
+
+.titulo {
+    color: #ffb300;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.info {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.carrito {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+    font-size: 14px;
+}
+
+button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
